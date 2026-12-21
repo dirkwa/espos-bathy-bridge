@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.2 (2026-12-21)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Fixed
+* fix: bump espOS to v0.45.0 by @github-actions[bot] in https://github.com/dirkwa/espos-bathy-bridge/pull/45
+
+
+**Full Changelog**: https://github.com/dirkwa/espos-bathy-bridge/compare/v0.1.1...v0.1.2
+
 ## 0.1.1 (2026-12-08)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
